@@ -1,0 +1,120 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif; /* A clean, modern look */
+    background-color: #fff;
+    color: #1a1a1a;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #fff;
+    text-decoration: none;
+}
+.navbar a .logo {
+    text-decoration: none;
+    display: inline-block; /* Helps ensure the decoration doesn't leak in */
+    color: #000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.logo {
+    text-decoration: none;
+    
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 50px;
+    background-color: #fcf6f7; /* Very light pink background */
+}
+
+.hero-content h1 {
+    font-size: 80px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.visit-btn {
+    padding: 12px 35px;
+    border-radius: 50px; /* This creates the 'pill' shape */
+    border: 1px solid #1a1a1a;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.visit-btn:hover {
+    background: #1a1a1a;
+    color: #fff;
+}
+.arrivals {
+    padding: 80px 8%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 equal columns */
+    gap: 30px;
+}
+
+/* Update your product card images */
+.product-card img {
+    width: 100%;
+    height: 450px; /* Force a consistent height */
+    object-fit: cover; /* This crops the image to fill the box perfectly */
+    border-radius: 15px;
+    background-color: #f4f4f4;
+    display: block;
+}
+
+/* Ensure the cards themselves have a uniform layout */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Keeps the button at the bottom */
+    text-align: left; /* Aligns text like your reference image */
+}
+.category-header {
+    text-align: center;      /* Centers the text horizontally */
+    padding: 60px 20px;     /* Adds space at the top and bottom */
+    display: flex;
+    flex-direction: column;  /* Keeps the H1 above the P tag */
+    align-items: center;     /* Centers the items if you use flex */
+    justify-content: center;
+}
+
+.category-header h1 {
+    margin-bottom: 10px;    /* Adds a little gap between the title and the subtitle */
+}
